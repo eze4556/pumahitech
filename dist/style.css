@@ -23,3 +23,36 @@ dialog{width:min(1000px,calc(100vw - 30px));max-height:calc(100dvh - 28px);paddi
 @media(max-width:350px){.form-grid,.product-grid{grid-template-columns:1fr}.header-cta{display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 .show-all{display:flex;width:max-content;margin:24px auto 0}.dialog-close:hover{background:#e4edf6}.action:disabled{opacity:.65;cursor:wait;transform:none}
+
+.brand-avatar {
+  --avatar-size: 46px;
+  position: relative;
+  flex: 0 0 var(--avatar-size);
+  inline-size: var(--avatar-size);
+  block-size: var(--avatar-size);
+  overflow: hidden;
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+  background: radial-gradient(circle at 48% 33%, #486c91, #14273f 74%);
+}
+.brand-avatar img {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 290%;
+  max-width: none;
+  height: auto;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  translate: -55% 0;
+  transform-origin: 55% 13%;
+  animation: brand-puma-idle 4.2s ease-in-out infinite;
+}
+@keyframes brand-puma-idle {
+  45% { transform: translateY(-1px) rotate(-3deg); }
+  72% { transform: translateY(1px) rotate(1.5deg); }
+}
+@media (max-width: 610px) {
+  .brand-avatar { --avatar-size: 40px; }
+}
