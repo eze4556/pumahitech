@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Maquinaria industrial Puma Hi-Tech. Corte láser, plegado, estampado, soldadura, curvado, inyección y componentes.">
+<meta name="theme-color" content="#0b1a2d">
+<title>Puma Hi-Tech | Maquinaria e ingeniería industrial</title>
+<link rel="icon" href="assets/marca-puma.jpg"><link rel="stylesheet" href="style.css">
+<script src="inventory.js" defer></script><script src="catalog.js" defer></script><script src="config.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="#inicio" aria-label="Puma Hi-Tech, inicio"><img src="assets/marca-puma.jpg" alt="" width="46" height="46"><span><strong>PUMA<span> HI-TECH</span></strong><small>MAQUINARIA INDUSTRIAL</small></span></a>
+    <button class="menu-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menú de navegación">☰</button>
+    <nav id="nav" aria-label="Navegación principal">
+      <a class="current" href="#inicio">Inicio</a>
+      <div class="nav-categories"><a href="#categorias">Categorías</a><button class="nav-caret" type="button" aria-controls="nav-families" aria-expanded="false" aria-label="Abrir lista de categorías">⌄</button><div class="nav-families" id="nav-families" hidden></div></div>
+      <a href="#ingenieria">Ingeniería</a><a href="#videos">Videos</a><a href="#contacto">Contacto</a>
+    </nav>
+    <a class="action header-cta" href="#contacto">Consultar <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="contenido">
+  <section class="hero" id="inicio" aria-label="Equipos destacados" aria-roledescription="carrusel">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <div class="hero-copy" id="hero-copy">
+        <p class="eyebrow hero-eyebrow"><span></span> MAQUINARIA E INGENIERÍA INDUSTRIAL</p>
+        <h1 id="hero-title">Corte láser <em>industrial</em></h1>
+        <p id="hero-description">Equipos de fibra y doble fuente para chapa, tubos y líneas de producción automatizadas.</p>
+        <a class="action light-outline" id="hero-link" href="#categorias" data-filter="corte">Explorar equipos <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-machine-scene"><div class="machine-halo"></div><img id="hero-machine" alt="Máquina de corte láser con mesas de intercambio" width="750" height="517"></div>
+        <div class="hero-guide"><div class="hero-bubble" id="hero-puma">Explorá conmigo nuestros equipos de corte láser.</div><img class="puma-motion" src="assets/puma.png" alt="El puma de Puma Hi-Tech presenta la maquinaria" width="1024" height="1536"></div>
+      </div>
+      <div class="carousel" aria-label="Controles del carrusel"><div class="slide-select" id="slide-select"></div><button class="pause" type="button" id="pause" aria-label="Pausar carrusel">Ⅱ</button></div>
+      <a class="hero-down" href="#categorias" aria-label="Ir a categorías">↓</a>
+    </div>
+  </section>
+
+  <section class="catalog section" id="categorias">
+    <div class="wrap">
+      <div class="section-top"><div><p class="eyebrow"><span></span> CATÁLOGO INDUSTRIAL</p><h2>Categorías <em>de equipos</em></h2></div><p>Encontrá el equipo para tu proceso. Explorá fotos, aplicaciones y datos técnicos en cada ficha.</p></div>
+      <div class="filters" id="filters" aria-label="Filtrar por categoría"></div>
+      <div class="catalog-controls"><p class="catalog-count" id="catalog-count" aria-live="polite"></p><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Buscar equipo o modelo" aria-label="Buscar equipo o modelo"></label></div>
+      <div class="product-grid" id="product-grid"></div>
+      <noscript><p>El catálogo interactivo requiere JavaScript.</p></noscript>
+    </div>
+  </section>
+  <section class="section process" aria-labelledby="applications-title">
+    <div class="wrap">
+      <div class="section-top"><div><p class="eyebrow"><span></span> APLICACIONES</p><h2 id="applications-title">De la chapa <em>a la pieza final</em></h2></div><p>Equipos para distintos materiales, geometrías y volúmenes de producción.</p></div>
+      <div class="process-grid" id="process-grid"></div>
+    </div>
+  </section>
+  <section class="section engineering" id="ingenieria">
+    <div class="wrap engineering-layout">
+      <div class="engineering-visual"><img id="engineering-photo" alt="Equipos en una planta de producción" loading="lazy" width="640" height="360"></div>
+      <div class="engineering-copy">
+        <p class="eyebrow"><span></span> SOLUCIONES A MEDIDA</p><h2>Tu maquinaria.<br><em>Tu marca.</em></h2>
+        <p>Desarrollá tu propia línea de equipos con Puma Hi-Tech, desde la configuración inicial hasta la puesta en marcha.</p>
+        <div class="engineering-options">
+          <article><span class="mini-icon" aria-hidden="true">◇</span><div><h3>Personalización OEM / ODM</h3><p>Equipos llave en mano con carenado, colores, componentes y prestaciones adaptados al proyecto.</p></div></article>
+          <article><span class="mini-icon" aria-hidden="true">⌘</span><div><h3>Fabricación local SKD / CKD</h3><p>Ingeniería en SolidWorks, planos de fabricación y kits de componentes para ensamblar localmente, con asistencia técnica.</p></div></article>
+        </div>
+        <a href="#contacto" class="action">Contanos tu proyecto <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+  <section class="section video-section" id="videos">
+    <div class="wrap">
+      <div class="section-top"><div><p class="eyebrow"><span></span> DEMOSTRACIONES</p><h2>Máquinas <em>en acción</em></h2></div><p>Recorré la planta y mirá cómo trabajan los equipos de corte, plegado, soldadura y curvado.</p></div>
+      <div class="video-layout"><div class="video-frame"><video id="demo" controls playsinline preload="none" aria-label="Demostración de maquinaria"></video><p class="video-error" id="video-error" hidden>Este navegador no puede reproducir este archivo. <a id="video-file">Descargar video</a></p></div><div class="video-list" id="video-list" aria-label="Seleccionar demostración"></div></div>
+    </div>
+  </section>
+  <section class="section contact" id="contacto">
+    <div class="wrap contact-layout">
+      <div class="contact-copy"><p class="eyebrow"><span></span> CONTACTO</p><h2>Hablemos <em>de tu proyecto</em></h2><p>Contanos qué querés fabricar, qué material usás y qué capacidad necesitás. Con esos datos podemos orientar la consulta al equipo adecuado.</p><img src="assets/puma.png" alt="" class="contact-puma puma-motion" width="480" height="720" loading="lazy"></div>
+      <form id="inquiry" class="form">
+        <h3>Consulta comercial</h3>
+        <div class="form-grid">
+          <label>Nombre y apellido <span>*</span><input name="name" autocomplete="name" required maxlength="120"></label>
+          <label>Empresa<input name="company" autocomplete="organization" maxlength="140"></label>
+          <label>Email <span>*</span><input type="email" name="email" autocomplete="email" required maxlength="180"></label>
+          <label>Teléfono<input type="tel" name="phone" autocomplete="tel" maxlength="45"></label>
+          <label class="full">Equipo de interés<select name="product" id="inquiry-product"><option value="">Seleccioná un equipo (opcional)</option></select></label>
+          <label class="full">Consulta <span>*</span><textarea name="message" required rows="4" maxlength="3000" placeholder="Material, medidas o detalles del proyecto"></textarea></label>
+        </div>
+        <p class="form-note" id="form-note">El envío por email estará disponible cuando se conecte el correo comercial.</p>
+        <p class="form-status" id="form-status" role="status" hidden></p>
+        <button class="action" type="submit">Enviar consulta <span aria-hidden="true">↗</span></button>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="wrap footer-inner">
+  <a class="brand" href="#inicio" aria-label="Puma Hi-Tech, inicio"><img src="assets/marca-puma.jpg" alt="" width="42" height="42"><span><strong>PUMA<span> HI-TECH</span></strong><small>MAQUINARIA INDUSTRIAL</small></span></a>
+  <div class="footer-links"><a href="#categorias">Categorías</a><a href="#ingenieria">Ingeniería</a><a href="#videos">Videos</a><a href="#contacto">Contacto</a></div>
+  <a class="back-top" href="#inicio" aria-label="Volver arriba">↑</a>
+</div></footer>
+<dialog id="product-dialog" aria-labelledby="detail-title"><div class="dialog-inner"><button class="dialog-close" type="button" aria-label="Cerrar ficha">×</button><div id="detail"></div></div></dialog>
+</body></html>
