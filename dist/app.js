@@ -204,7 +204,7 @@ function openProduct(item, button) {
   detail.innerHTML = '<div class="detail-heading"><p class="eyebrow"><span></span>' + toText(familyName[item.category]) +
     '</p><h2 id="detail-title">' + toText(item.title) + '</h2></div><div class="detail-layout">' + gallery +
     '<div class="detail-copy"><p>' + toText(item.description) +
-    '</p><div class="guide-detail"><img class="puma-motion" src="assets/puma.png" alt="Puma" width="72" height="95"><p>' +
+    '</p><div class="guide-detail"><img class="puma-motion" src="assets/puma-casco.png" alt="Puma" width="72" height="95"><p>' +
     toText(item.guide) + '</p></div><button class="action" type="button" id="consult-product">Consultar por este equipo <span aria-hidden="true">↗</span></button></div></div>' +
     specifications(item.rows);
   dialog.showModal();

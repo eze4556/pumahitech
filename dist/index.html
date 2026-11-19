@@ -6,18 +6,18 @@
 <meta name="theme-color" content="#0b1a2d">
 <title>Puma Hi-Tech | Maquinaria e ingeniería industrial</title>
 <link rel="icon" href="assets/marca-puma.jpg"><link rel="stylesheet" href="style.css">
-<script src="inventory.js" defer></script><script src="catalog.js" defer></script><script src="config.js" defer></script><script src="app.js" defer></script>
+<script src="inventory.js" defer></script><script src="catalog.js" defer></script><script src="config.js" defer></script><script src="app.js" defer></script><script src="partners.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <header class="top">
   <div class="wrap top-inner">
-    <a class="brand" href="#inicio" aria-label="Puma Hi-Tech, inicio"><span class="brand-avatar" aria-hidden="true"><img src="assets/puma.png" alt="" width="1024" height="1536"></span><span><strong>PUMA<span> HI-TECH</span></strong><small>MAQUINARIA INDUSTRIAL</small></span></a>
+    <a class="brand" href="#inicio" aria-label="Puma Hi-Tech, inicio"><span class="brand-avatar" aria-hidden="true"><img src="assets/puma-casco.png" alt="" width="1024" height="1536"></span><span><strong>PUMA<span> HI-TECH</span></strong><small>MAQUINARIA INDUSTRIAL</small></span></a>
     <button class="menu-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menú de navegación">☰</button>
     <nav id="nav" aria-label="Navegación principal">
       <a class="current" href="#inicio">Inicio</a>
       <div class="nav-categories"><a href="#categorias">Categorías</a><button class="nav-caret" type="button" aria-controls="nav-families" aria-expanded="false" aria-label="Abrir lista de categorías">⌄</button><div class="nav-families" id="nav-families" hidden></div></div>
-      <a href="#ingenieria">Ingeniería</a><a href="#videos">Videos</a><a href="#contacto">Contacto</a>
+      <a href="#ingenieria">Ingeniería</a><a href="#representantes">Representantes</a><a href="#videos">Videos</a><a href="#contacto">Contacto</a>
     </nav>
     <a class="action header-cta" href="#contacto">Consultar <span aria-hidden="true">↗</span></a>
   </div>
@@ -30,16 +30,28 @@
         <p class="eyebrow hero-eyebrow"><span></span> MAQUINARIA E INGENIERÍA INDUSTRIAL</p>
         <h1 id="hero-title">Corte láser <em>industrial</em></h1>
         <p id="hero-description">Equipos de fibra y doble fuente para chapa, tubos y líneas de producción automatizadas.</p>
-        <a class="action light-outline" id="hero-link" href="#categorias" data-filter="corte">Explorar equipos <span aria-hidden="true">↗</span></a>
+        <div class="hero-actions"><a class="action light-outline" id="hero-link" href="#categorias" data-filter="corte">Explorar equipos <span aria-hidden="true">↗</span></a><a class="hero-partner-link" href="#representantes">Trabaje con nosotros</a></div>
       </div>
       <div class="hero-visual">
         <div class="hero-machine-scene"><div class="machine-halo"></div><img id="hero-machine" alt="Máquina de corte láser con mesas de intercambio" width="750" height="517"></div>
-        <div class="hero-guide"><div class="hero-bubble" id="hero-puma">Explorá conmigo nuestros equipos de corte láser.</div><img class="puma-motion" src="assets/puma.png" alt="El puma de Puma Hi-Tech presenta la maquinaria" width="1024" height="1536"></div>
+        <div class="hero-guide"><div class="hero-bubble" id="hero-puma">Explorá conmigo nuestros equipos de corte láser.</div><img class="puma-motion" src="assets/puma-casco.png" alt="El puma de Puma Hi-Tech presenta la maquinaria" width="1024" height="1536"></div>
       </div>
       <div class="carousel" aria-label="Controles del carrusel"><div class="slide-select" id="slide-select"></div><button class="pause" type="button" id="pause" aria-label="Pausar carrusel">Ⅱ</button></div>
       <a class="hero-down" href="#categorias" aria-label="Ir a categorías">↓</a>
     </div>
   </section>
+
+  <section class="partner-banner" aria-labelledby="partner-banner-title">
+    <div class="wrap partner-banner-inner">
+      <div>
+        <p class="eyebrow"><span></span> REPRESENTANTES Y DISTRIBUIDORES</p>
+        <h2 id="partner-banner-title">Trabaje con nosotros</h2>
+        <p>Represente las líneas de maquinaria Puma Hi-Tech en su región.</p>
+      </div>
+      <a class="action partner-action" href="#representantes">Presentar mi empresa</a>
+    </div>
+  </section>
+
 
   <section class="catalog section" id="categorias">
     <div class="wrap">
@@ -70,6 +82,85 @@
       </div>
     </div>
   </section>
+  <section class="section partners" id="representantes" aria-labelledby="partners-title">
+    <div class="wrap">
+      <div class="partners-intro">
+        <div>
+          <p class="eyebrow"><span></span> TRABAJE CON NOSOTROS</p>
+          <h2 id="partners-title">Conviértase en <em>Representante Comercial / Distribuidor Oficial</em></h2>
+          <p>¿Está interesado en representar nuestras líneas de maquinaria en su región? Complete el siguiente formulario con los datos de su empresa. Nuestro departamento de comercio exterior y desarrollo se pondrá en contacto con usted en un plazo de 48 a 72 horas hábiles.</p>
+        </div>
+        <img class="partners-puma puma-motion" src="assets/puma-casco.png" alt="El pumita con casco de trabajo le da la bienvenida" loading="lazy" width="1024" height="1536">
+      </div>
+      <form id="partner-form" class="partner-form" enctype="multipart/form-data" aria-label="Solicitud de representación comercial">
+        <p class="partner-required">Los campos con * son obligatorios.</p>
+        <fieldset class="partner-block">
+          <legend>Datos de la empresa solicitante</legend>
+          <div class="partner-grid">
+            <label>Nombre de la empresa / Razón social <span>*</span><input name="company" autocomplete="organization" required maxlength="180"></label>
+            <label>Sitio web<input type="url" name="website" autocomplete="url" placeholder="https://suempresa.com"><small>Ayuda a conocer el rubro actual de su empresa.</small></label>
+            <label>País y ciudad / Provincia <span>*</span><input name="location" required maxlength="180" placeholder="País, ciudad o provincia"></label>
+            <label>Antigüedad en el mercado<select name="years_in_business"><option value="">Seleccione una opción</option><option>Menos de 2 años</option><option>2-5 años</option><option>5-10 años</option><option>Más de 10 años</option></select></label>
+            <label>Cantidad de empleados<select name="employees"><option value="">Seleccione una opción</option><option>1-5</option><option>6-20</option><option>21-50</option><option>+50</option></select></label>
+          </div>
+        </fieldset>
+        <fieldset class="partner-block">
+          <legend>Datos de contacto</legend>
+          <div class="partner-grid">
+            <label>Nombre y apellido del contacto <span>*</span><input name="contact_name" autocomplete="name" required maxlength="140"></label>
+            <label>Cargo en la empresa <span>*</span><input name="position" autocomplete="organization-title" required maxlength="140" placeholder="Director comercial, gerente general, dueño"></label>
+            <label>Correo electrónico corporativo <span>*</span><input type="email" name="email" autocomplete="email" required maxlength="180"></label>
+            <label>Teléfono / WhatsApp con código de país <span>*</span><input type="tel" name="phone" autocomplete="tel" required maxlength="60" placeholder="+54 ..."></label>
+          </div>
+        </fieldset>
+        <fieldset class="partner-block">
+          <legend>Perfil comercial y técnico</legend>
+          <div class="partner-grid">
+            <label class="full">Zona o territorio que desea representar<input name="territory" maxlength="220" placeholder="Todo el país, Región Centro, Provincia de Santa Fe"></label>
+            <fieldset class="partner-choices full">
+              <legend>¿Qué industrias o sectores atiende actualmente?</legend>
+              <div class="check-grid">
+                <label><input type="checkbox" name="industries" value="Agropecuario">Agropecuario</label>
+                <label><input type="checkbox" name="industries" value="Construcción">Construcción</label>
+                <label><input type="checkbox" name="industries" value="Minería">Minería</label>
+                <label><input type="checkbox" name="industries" value="Alimenticio">Alimenticio</label>
+                <label><input type="checkbox" name="industries" value="Metalmecánico">Metalmecánico</label>
+                <label><input type="checkbox" name="industries" value="Logística">Logística</label>
+                <label><input type="checkbox" name="industries" value="Otro">Otro</label>
+              </div>
+            </fieldset>
+            <label class="full">¿Representa actualmente a otras marcas de maquinaria?<select name="other_brands" id="partner-other-brands" aria-controls="partner-brands-details"><option value="">Seleccione una opción</option><option value="Sí">Sí</option><option value="No">No</option></select></label>
+            <label class="full" id="partner-brands-details" hidden>Indique qué marcas y qué tipo de equipos comercializa <span>*</span><textarea name="brands_details" rows="3" maxlength="2000" disabled></textarea></label>
+            <fieldset class="partner-choices full">
+              <legend>Infraestructura disponible</legend>
+              <div class="check-grid infrastructure-grid">
+                <label><input type="checkbox" name="infrastructure" value="Local comercial / Showroom a la calle">Local comercial / Showroom a la calle</label>
+                <label><input type="checkbox" name="infrastructure" value="Depósito / Almacén propio">Depósito / Almacén propio</label>
+                <label><input type="checkbox" name="infrastructure" value="Taller de servicio técnico y mantenimiento">Taller de servicio técnico y mantenimiento</label>
+                <label><input type="checkbox" name="infrastructure" value="Flota de vehículos comerciales / de asistencia">Flota de vehículos comerciales / de asistencia</label>
+                <label><input type="checkbox" name="infrastructure" value="Equipo de ventas en calle">Equipo de ventas en calle</label>
+              </div>
+            </fieldset>
+            <label class="full">¿Cuenta con personal técnico capacitado para brindar servicio postventa y repuestos?<select name="technical_service"><option value="">Seleccione una opción</option><option>Sí, contamos con taller propio</option><option>Sí, tercerizado</option><option>No, solo venta comercial</option></select></label>
+          </div>
+        </fieldset>
+        <fieldset class="partner-block">
+          <legend>Información adicional</legend>
+          <div class="partner-grid">
+            <label class="full">¿Por qué está interesado en representar nuestra marca y cuál es su proyección de ventas estimada para el primer año? <span>*</span><textarea name="motivation_and_sales" required rows="5" maxlength="6000"></textarea></label>
+            <label class="full">Adjuntar perfil comercial / Presentación de la empresa (opcional)<input type="file" name="company_profile" id="partner-profile" accept=".pdf,application/pdf" aria-describedby="partner-file-hint"><small id="partner-file-hint">Adjunte su presentación en formato PDF.</small></label>
+          </div>
+        </fieldset>
+        <div class="partner-submit">
+          <p class="form-note" id="partner-note">El envío de solicitudes estará disponible cuando se conecte el correo comercial.</p>
+          <p class="form-status" id="partner-status" role="status" aria-live="polite" hidden></p>
+          <button class="action" type="submit">Enviar solicitud de representación</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+
   <section class="section video-section" id="videos">
     <div class="wrap">
       <div class="section-top"><div><p class="eyebrow"><span></span> DEMOSTRACIONES</p><h2>Máquinas <em>en acción</em></h2></div><p>Recorré la planta y mirá cómo trabajan los equipos de corte, plegado, soldadura y curvado.</p></div>
@@ -78,7 +169,7 @@
   </section>
   <section class="section contact" id="contacto">
     <div class="wrap contact-layout">
-      <div class="contact-copy"><p class="eyebrow"><span></span> CONTACTO</p><h2>Hablemos <em>de tu proyecto</em></h2><p>Contanos qué querés fabricar, qué material usás y qué capacidad necesitás. Con esos datos podemos orientar la consulta al equipo adecuado.</p><img src="assets/puma.png" alt="" class="contact-puma puma-motion" width="480" height="720" loading="lazy"></div>
+      <div class="contact-copy"><p class="eyebrow"><span></span> CONTACTO</p><h2>Hablemos <em>de tu proyecto</em></h2><p>Contanos qué querés fabricar, qué material usás y qué capacidad necesitás. Con esos datos podemos orientar la consulta al equipo adecuado.</p><img src="assets/puma-casco.png" alt="" class="contact-puma puma-motion" width="480" height="720" loading="lazy"></div>
       <form id="inquiry" class="form">
         <h3>Consulta comercial</h3>
         <div class="form-grid">
@@ -97,8 +188,8 @@
   </section>
 </main>
 <footer class="footer"><div class="wrap footer-inner">
-  <a class="brand" href="#inicio" aria-label="Puma Hi-Tech, inicio"><img src="assets/marca-puma.jpg" alt="" width="42" height="42"><span><strong>PUMA<span> HI-TECH</span></strong><small>MAQUINARIA INDUSTRIAL</small></span></a>
-  <div class="footer-links"><a href="#categorias">Categorías</a><a href="#ingenieria">Ingeniería</a><a href="#videos">Videos</a><a href="#contacto">Contacto</a></div>
+  <a class="brand" href="#inicio" aria-label="Puma Hi-Tech, inicio"><span class="brand-avatar" aria-hidden="true"><img src="assets/puma-casco.png" alt="" width="1024" height="1536"></span><span><strong>PUMA<span> HI-TECH</span></strong><small>MAQUINARIA INDUSTRIAL</small></span></a>
+  <div class="footer-links"><a href="#categorias">Categorías</a><a href="#ingenieria">Ingeniería</a><a href="#representantes">Representantes</a><a href="#videos">Videos</a><a href="#contacto">Contacto</a></div>
   <a class="back-top" href="#inicio" aria-label="Volver arriba">↑</a>
 </div></footer>
 <dialog id="product-dialog" aria-labelledby="detail-title"><div class="dialog-inner"><button class="dialog-close" type="button" aria-label="Cerrar ficha">×</button><div id="detail"></div></div></dialog>
