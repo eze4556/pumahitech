@@ -12,33 +12,67 @@
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <header class="top">
   <div class="wrap top-inner">
-    <a class="brand" href="#inicio" aria-label="Puma Hi-Tech, inicio"><span class="brand-avatar" aria-hidden="true"><img src="assets/puma-casco.png" alt="" width="1024" height="1536"></span><span><strong>PUMA<span> HI-TECH</span></strong><small>MAQUINARIA INDUSTRIAL</small></span></a>
+    <a class="brand brand-main" href="#inicio" aria-label="Puma Hi-Tech, inicio"><img src="assets/logo-puma-hi-tech.png" alt="Puma Hi-Tech Maquinaria · More Technology" width="760" height="270"></a>
     <button class="menu-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menú de navegación">☰</button>
     <nav id="nav" aria-label="Navegación principal">
-      <a class="current" href="#inicio">Inicio</a>
-      <div class="nav-categories"><a href="#categorias">Categorías</a><button class="nav-caret" type="button" aria-controls="nav-families" aria-expanded="false" aria-label="Abrir lista de categorías">⌄</button><div class="nav-families" id="nav-families" hidden></div></div>
-      <a href="#ingenieria">Ingeniería</a><a href="#representantes">Representantes</a><a href="#videos">Videos</a><a href="#contacto">Contacto</a>
+      <a class="current" href="#inicio">Home</a>
+      <a href="#ingenieria">About us</a>
+      <a href="equipamientos.html" target="_blank" rel="noopener">Equipment <span class="sr-only">(se abre en una pestaña nueva)</span></a>
+      <a class="nav-build" href="#ingenieria">Build your own fiber laser cutting machine</a>
+      <a class="nav-spares" href="#categorias" data-filter="componentes">Spare parts &amp; components</a>
+      <a href="#contacto">Contact us</a>
     </nav>
-    <a class="action header-cta" href="#contacto">Consultar <span aria-hidden="true">↗</span></a>
+    <a class="header-partner" href="#representantes" aria-label="Be our partner: presentar mi empresa"><span aria-hidden="true">Be our<br>partner</span></a>
   </div>
 </header>
 <main id="contenido">
-  <section class="hero" id="inicio" aria-label="Equipos destacados" aria-roledescription="carrusel">
+  <section class="hero" id="inicio" aria-label="Puma Hi-Tech presenta sus equipos" aria-roledescription="carrusel">
     <div class="hero-grid" aria-hidden="true"></div>
     <div class="wrap hero-inner">
       <div class="hero-copy" id="hero-copy">
-        <p class="eyebrow hero-eyebrow"><span></span> MAQUINARIA E INGENIERÍA INDUSTRIAL</p>
+        <p class="eyebrow hero-eyebrow"><span></span> EL SHOWROOM DE PUMA HI-TECH</p>
         <h1 id="hero-title">Corte láser <em>industrial</em></h1>
         <p id="hero-description">Equipos de fibra y doble fuente para chapa, tubos y líneas de producción automatizadas.</p>
-        <div class="hero-actions"><a class="action light-outline" id="hero-link" href="#categorias" data-filter="corte">Explorar equipos <span aria-hidden="true">↗</span></a><a class="hero-partner-link" href="#representantes">Trabaje con nosotros</a></div>
+        <div class="hero-actions"><a class="action light-outline" id="hero-link" href="#categorias" data-filter="corte">Conocer esta línea <span aria-hidden="true">↗</span></a><a class="hero-partner-link" href="#representantes">Trabaje con nosotros</a></div>
       </div>
-      <div class="hero-visual">
-        <div class="hero-machine-scene"><div class="machine-halo"></div><img id="hero-machine" alt="Máquina de corte láser con mesas de intercambio" width="750" height="517"></div>
-        <div class="hero-guide"><div class="hero-bubble" id="hero-puma">Explorá conmigo nuestros equipos de corte láser.</div><img class="puma-motion" src="assets/puma-casco.png" alt="El puma de Puma Hi-Tech presenta la maquinaria" width="1024" height="1536"></div>
+      <div class="showroom-stage" aria-label="Escenario de maquinaria">
+        <div class="factory-photo" aria-hidden="true"><img src="assets/posters/01.jpg" alt=""></div>
+        <div class="factory-atmosphere" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="factory-station"><span>RECORRIDO DE PLANTA</span><strong id="station-title">CORTE LÁSER</strong></div>
+        <div class="stage-glow" aria-hidden="true"></div>
+        <div class="hero-machine-scene"><div class="machine-halo"></div><img id="hero-machine" alt="Máquina destacada" width="750" height="517"></div>
+        <div class="hero-guide"><div class="hero-bubble" id="hero-puma" aria-live="polite">Explorá conmigo nuestros equipos de corte láser.</div><img class="puma-motion" id="hero-mascot" src="assets/mascota-animada/puma-caminando.webp" alt="El puma de Puma Hi-Tech presenta la maquinaria" width="384" height="576"></div>
+        <div class="stage-floor" aria-hidden="true"><span></span></div>
       </div>
-      <div class="carousel" aria-label="Controles del carrusel"><div class="slide-select" id="slide-select"></div><button class="pause" type="button" id="pause" aria-label="Pausar carrusel">Ⅱ</button></div>
-      <a class="hero-down" href="#categorias" aria-label="Ir a categorías">↓</a>
+      <div class="showroom-controls" aria-label="Elegir una línea de maquinaria"><button class="showroom-arrow" id="slide-prev" type="button" aria-label="Línea anterior">←</button><div class="slide-select" id="slide-select"></div><button class="showroom-arrow" id="slide-next" type="button" aria-label="Línea siguiente">→</button><span class="showroom-counter" id="showroom-counter" aria-live="polite">01 / 07</span></div>
     </div>
+  </section>
+
+  <section class="trust-ribbon" aria-label="Ventajas de Puma Hi-Tech">
+    <div class="wrap trust-ribbon-inner">
+      <article><span class="trust-icon" aria-hidden="true">01</span><div><strong>Ingeniería para producción real</strong><small>Soluciones de chapa, tubo y manufactura</small></div></article>
+      <article><span class="trust-icon" aria-hidden="true">02</span><div><strong>Configuración a medida</strong><small>Equipos adaptados al proceso de cada planta</small></div></article>
+      <article><span class="trust-icon" aria-hidden="true">03</span><div><strong>Asistencia en cada etapa</strong><small>Selección, puesta en marcha y postventa</small></div></article>
+    </div>
+  </section>
+
+  <section class="home-highlights section" aria-labelledby="highlights-title">
+    <div class="wrap">
+      <div class="section-top"><div><p class="eyebrow"><span></span> TECNOLOGÍA PARA TU PLANTA</p><h2 id="highlights-title">Soluciones que <em>mueven la industria</em></h2></div><a class="text-link" href="equipamientos.html" target="_blank" rel="noopener">Explorar todos los equipos <span aria-hidden="true">↗</span></a></div>
+      <div class="highlight-grid" id="home-highlights"></div>
+    </div>
+  </section>
+
+  <section class="factory-story" aria-labelledby="factory-story-title">
+    <div class="factory-story-image" aria-hidden="true"></div>
+    <div class="wrap factory-story-inner">
+      <p class="eyebrow"><span></span> MÁS QUE MAQUINARIA</p>
+      <h2 id="factory-story-title">Una línea bien pensada cambia <em>todo el proceso.</em></h2>
+      <p>Desde el primer corte hasta la pieza terminada, te ayudamos a encontrar equipos y configuraciones para producir con precisión, continuidad y control.</p>
+      <div class="story-tags"><span>CORTE</span><i></i><span>PLEGADO</span><i></i><span>SOLDADURA</span><i></i><span>AUTOMATIZACIÓN</span></div>
+      <a class="action" href="#contacto">Hablemos de tu proyecto <span aria-hidden="true">↗</span></a>
+    </div>
+    <img class="factory-story-puma" src="assets/mascota-animada/puma-caminando.webp" alt="El Puma Hi-Tech recorre la fábrica" width="384" height="576" loading="lazy">
   </section>
 
   <section class="partner-banner" aria-labelledby="partner-banner-title">

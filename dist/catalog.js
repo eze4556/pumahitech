@@ -114,6 +114,72 @@ const additionalProducts = [
     description: "Sensores de temperatura con distintas longitudes de cable para seleccionar según el montaje.",
     guide: "Decime el tipo de sensor y la longitud de cable que necesitás.",
     rows: [["Longitudes documentadas", "40, 50, 60, 80, 90, 100, 120, 130, 140 y 150 cm"]]
+  },
+  {
+    id: "soldadora-automatica-multieje", category: "soldadura", title: "Soldadora láser automática multieje", photos: photosFor("soldadora-automatica-multieje", range(1, 5)), light: true,
+    description: "Sistema de soldadura láser de fibra con plataformas configurables de 3 a 6 ejes para cordones precisos y repetibles, incluso en piezas tridimensionales.",
+    guide: "Contame las dimensiones de las piezas, los materiales y el volumen de producción para revisar la configuración de ejes.",
+    rows: [["Movimiento", "3, 4, 5 o 6 ejes (opcional)"], ["Materiales documentados", "Acero al carbono, inoxidable, aluminio, galvanizado, latón y cobre"]]
+  },
+  {
+    id: "soldadora-portatil-refrigerada-aire", category: "soldadura", title: "Soldadora láser portátil refrigerada por aire", photos: photosFor("soldadora-portatil-refrigerada-aire", [1]), light: true,
+    description: "Equipo compacto de soldadura manual con refrigeración por aire, pensado para trabajos móviles y espacios de acceso reducido.",
+    guide: "Indicá el espesor, el metal y si necesitás trasladar el equipo entre puestos de trabajo.",
+    rows: [["Potencia documentada", "700–2.000 W"], ["Peso de referencia", "Fuente desde 23,5 kg; pistola desde 680 g"]]
+  },
+  {
+    id: "soldadora-portatil-4en1-aire", category: "soldadura", title: "Soldadora portátil 4 en 1 refrigerada por aire", photos: photosFor("soldadora-portatil-4en1-aire", range(1, 5)), light: true,
+    description: "Equipo portátil que reúne soldadura, corte, eliminación de óxido y limpieza de cordones. La refrigeración por aire evita un enfriador de agua externo.",
+    guide: "Decime qué operaciones querés reunir y qué metales vas a procesar.",
+    rows: [["Funciones", "Soldadura, corte, eliminación de óxido y limpieza de cordones"], ["Refrigeración", "Por aire"]]
+  },
+  {
+    id: "soldadora-portatil-5en1", category: "soldadura", title: "Soldadora láser portátil 5 en 1", photos: photosFor("soldadora-portatil-5en1", range(1, 4)), light: true,
+    description: "Sistema multifunción para soldadura, corte, remoción de óxido, limpieza de cordones y trabajo en chapas finas con bajo aporte térmico.",
+    guide: "Contame el material, el espesor y qué funciones necesitás usar en el mismo equipo.",
+    rows: [["Funciones", "Soldadura, corte, remoción de óxido, limpieza de cordones y chapas finas"]]
+  },
+  {
+    id: "soldadora-qcw750-mesa-manual", category: "soldadura", title: "Soldadora QCW-750 de mesa y manual", photos: photosFor("soldadora-qcw750-mesa-manual", [1]), light: true,
+    description: "Soldadora de fibra pulsada QCW con dos modos de trabajo: manual y de sobremesa. Su bajo aporte térmico resulta adecuado para metales delgados y letras corpóreas.",
+    guide: "Para revisar esta opción, indicá el tipo de pieza y si preferís soldar a mano o con apoyo de mesa.",
+    rows: [["Potencia máxima", "750 W"], ["Modos", "Manual y de mesa"], ["Refrigeración", "Por agua"]]
+  },
+  {
+    id: "soldadora-letras-aluminio", category: "soldadura", title: "Soldadora láser para letras de aluminio", photos: photosFor("soldadora-letras-aluminio", range(1, 3)), light: true,
+    description: "Equipo compacto de sobremesa para letras corpóreas, señalización, cajas de luz y piezas publicitarias metálicas, con un acabado de soldadura limpio.",
+    guide: "Compartí el material y el tamaño de las letras o piezas que fabricás.",
+    rows: [["Aplicaciones", "Letras de aluminio e inoxidable, rótulos, cajas de luz y productos publicitarios"]]
+  },
+  {
+    id: "soldadora-robotizada-6-ejes", category: "soldadura", title: "Soldadora láser robotizada de 6 ejes", photos: photosFor("soldadora-robotizada-6-ejes", range(1, 4)), light: true,
+    description: "Célula de soldadura láser de fibra con robot industrial de seis ejes para piezas metálicas complejas, cordones 3D y producción repetitiva.",
+    guide: "Indicá la geometría de las piezas, materiales y ritmo de producción para evaluar la integración.",
+    rows: [["Robot", "6 ejes"], ["Aplicaciones documentadas", "Automoción, chapa, maquinaria, mobiliario y equipos agrícolas"]]
+  },
+  {
+    id: "soldadora-yag-joyeria", category: "soldadura", title: "Soldadora láser YAG para joyería", photos: photosFor("soldadora-yag-joyeria", range(1, 3)), light: true,
+    description: "Equipo de pulsos para fabricación y reparación de joyas, con visualización por microscopio y cámara CCD para trabajar sobre piezas pequeñas.",
+    guide: "Contame qué metales y tamaños de piezas necesitás reparar o fabricar.",
+    rows: [["Configuraciones", "150 W de mesa con refrigeración por aire; 200 W vertical con refrigeración por agua"], ["Materiales documentados", "Oro, plata y metales de joyería"]]
+  },
+  {
+    id: "soldadora-qcw-mini", category: "soldadura", title: "Mini soldadora láser QCW", photos: photosFor("soldadora-qcw-mini", range(1, 2)), light: true,
+    description: "Soldadora QCW compacta y portátil para piezas pequeñas, chapas finas, señalética y trabajos de precisión.",
+    guide: "Indicá espesor, material y tamaño de la pieza para revisar si el formato mini se adapta al trabajo.",
+    rows: [["Espesores indicados", "0,3–1,5 mm"], ["Refrigeración", "Por aire"]]
+  },
+  {
+    id: "soldadora-portatil-4en1-agua", category: "soldadura", title: "Soldadora portátil 4 en 1 refrigerada por agua", photos: photosFor("soldadora-portatil-4en1-agua", range(1, 2)), light: true,
+    description: "Equipo portátil con cuatro funciones para procesar metales y refrigeración por agua para mantener un funcionamiento estable en jornadas de trabajo prolongadas.",
+    guide: "Comentame el tiempo de operación esperado, las funciones y los metales de tu aplicación.",
+    rows: [["Funciones", "Soldadura, corte, eliminación de óxido y limpieza de cordones"], ["Refrigeración", "Por agua"]]
+  },
+  {
+    id: "soldadora-qcw-750", category: "soldadura", title: "Soldadora de fibra QCW de 750 W", photos: photosFor("soldadora-qcw-750", range(1, 4)), light: true,
+    description: "Equipo compacto de soldadura por pulsos para chapas finas y componentes metálicos de precisión, con control térmico para ayudar a reducir la deformación.",
+    guide: "Pasame el espesor, el tipo de unión y el material para orientar la configuración.",
+    rows: [["Potencia máxima", "750 W"], ["Tecnología", "Láser de fibra de onda cuasicontinua (QCW)"], ["Refrigeración", "Por agua"]]
   }
 ];
 
@@ -140,7 +206,10 @@ const slides = [
   { heading: ["Corte láser", "industrial"], text: "Equipos de fibra y doble fuente para chapa, tubos y líneas de producción automatizadas.", puma: "Explorá conmigo nuestros equipos de corte láser.", product: recommended[0], category: "corte" },
   { heading: ["Plegado CNC", "de precisión"], text: "Centros automatizados y plegadoras para dar forma a la chapa en distintas geometrías.", puma: "Veamos qué centro de plegado se adapta a tus piezas.", product: recommended[1], category: "plegado" },
   { heading: ["Estampado", "y punzonado"], text: "Líneas integradas para alimentar, punzonar y cortar chapa en un mismo proceso.", puma: "Te muestro cómo combinar el corte y el punzonado.", product: recommended[2], category: "estampado" },
-  { heading: ["Soldadura", "láser"], text: "Desde equipos manuales hasta centros automatizados y robotizados para chapa.", puma: "Encontrá la soldadora que va con tu forma de trabajar.", product: recommended[3], category: "soldadura" }
+  { heading: ["Soldadura", "láser"], text: "Desde equipos manuales hasta centros automatizados y robotizados para chapa.", puma: "Encontrá la soldadora que va con tu forma de trabajar.", product: recommended[3], category: "soldadura" },
+  { heading: ["Curvado de", "tubos CNC"], text: "Curvadoras para fabricar piezas y estructuras tubulares con precisión repetible.", puma: "Con esta curvadora damos forma a tubos para distintos sectores industriales.", product: "curvadoras-cnc", category: "tubos" },
+  { heading: ["Inyección", "de plástico"], text: "Inyectoras remanufacturadas para producir piezas plásticas con configuraciones adaptadas a cada proceso.", puma: "Te cuento qué tener en cuenta para elegir una inyectora para tu producción.", product: "inyectoras-remanufacturadas", category: "inyeccion" },
+  { heading: ["Componentes", "industriales"], text: "Repuestos e insumos seleccionados para acompañar el funcionamiento de tus equipos.", puma: "También te acompaño con componentes y repuestos para el trabajo diario.", product: "termocuplas", category: "componentes" }
 ];
 
 const processes = [

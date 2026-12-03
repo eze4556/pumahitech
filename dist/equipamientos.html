@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explorá el catálogo completo de maquinaria Puma Hi-Tech, organizado por categorías y con filtros para encontrar el equipo adecuado.">
+  <meta name="theme-color" content="#0b1a2d">
+  <title>Equipamientos | Puma Hi-Tech</title>
+  <link rel="icon" href="assets/marca-puma.jpg">
+  <link rel="stylesheet" href="style.css">
+  <script src="inventory.js" defer></script>
+  <script src="catalog.js" defer></script>
+  <script src="equipamientos.js" defer></script>
+</head>
+<body class="equipment-page">
+  <a class="skip" href="#catalogo-completo">Saltar al catálogo</a>
+  <header class="top equipment-top">
+    <div class="wrap top-inner">
+      <a class="brand brand-main" href="index.html#inicio" aria-label="Puma Hi-Tech, inicio"><img src="assets/logo-puma-hi-tech.png" alt="Puma Hi-Tech Maquinaria · More Technology" width="760" height="270"></a>
+      <button class="menu-toggle equipment-menu-toggle" type="button" aria-controls="equipment-navigation" aria-expanded="false" aria-label="Abrir navegación">☰</button>
+      <nav id="equipment-navigation" aria-label="Navegación de equipamientos">
+        <a href="index.html#inicio">Home</a>
+        <a class="current" href="equipamientos.html" aria-current="page">Equipment</a>
+        <a href="index.html#ingenieria">About us</a>
+        <a href="index.html#contacto">Contact us</a>
+      </nav>
+      <a class="header-partner" href="index.html#representantes" aria-label="Be our partner"><span aria-hidden="true">Be our<br>partner</span></a>
+    </div>
+  </header>
+  <main>
+    <section class="equipment-intro" aria-labelledby="equipment-title">
+      <div class="equipment-intro-photo" aria-hidden="true"></div>
+      <div class="wrap equipment-intro-inner">
+        <div class="equipment-intro-copy">
+          <p class="eyebrow"><span></span> SOLUCIONES PARA CADA PROCESO</p>
+          <h1 id="equipment-title">Encontrá el equipo <em>para tu industria.</em></h1>
+          <p>Explorá las líneas de corte, plegado, soldadura, tubos y más. Filtrá el catálogo y compará las opciones para tu planta.</p>
+          <div class="equipment-stats"><span><strong id="equipment-total">47</strong> equipos</span><i></i><span><strong>08</strong> categorías</span></div>
+        </div>
+        <div class="equipment-puma-scene" aria-label="El Puma Hi-Tech acompaña la búsqueda de equipos">
+          <div class="equipment-puma-speech">¡Vamos! Te ayudo a encontrar la máquina adecuada.</div>
+          <img src="assets/mascota-animada/puma-caminando.webp" alt="El Puma Hi-Tech camina por la fábrica" width="384" height="576">
+          <span class="equipment-puma-shadow" aria-hidden="true"></span>
+        </div>
+        <a class="equipment-scroll" href="#catalogo-completo"><span>EXPLORAR CATÁLOGO</span><b aria-hidden="true">↓</b></a>
+      </div>
+    </section>
+
+    <section class="equipment-catalog section" id="catalogo-completo" aria-labelledby="catalog-title">
+      <div class="wrap">
+        <div class="section-top equipment-section-top">
+          <div><p class="eyebrow"><span></span> CATÁLOGO PUMA HI-TECH</p><h2 id="catalog-title">Todas las <em>categorías</em></h2></div>
+          <p>Usá los filtros para encontrar rápidamente una máquina, proceso o modelo.</p>
+        </div>
+        <div class="equipment-tools">
+          <div class="equipment-filters" id="equipment-filters" aria-label="Filtrar equipos por categoría"></div>
+          <label class="search equipment-search"><span aria-hidden="true">⌕</span><input id="equipment-search" type="search" placeholder="Buscar equipo, proceso o modelo" aria-label="Buscar equipo, proceso o modelo"></label>
+        </div>
+        <div class="equipment-results-line"><p class="catalog-count" id="equipment-count" aria-live="polite"></p><span>Seleccioná una ficha para ver más información</span></div>
+        <div class="equipment-grid" id="equipment-grid"></div>
+        <p class="equipment-empty" id="equipment-empty" hidden>No encontramos equipos para esa búsqueda. Probá con otro término o categoría.</p>
+      </div>
+    </section>
+    <section class="equipment-contact-band">
+      <div class="wrap equipment-contact-inner"><div><p class="eyebrow"><span></span> TE AYUDAMOS A ELEGIR</p><h2>¿Tenés un proyecto en marcha?</h2><p>Contanos qué querés producir y te orientamos sobre los equipos disponibles.</p></div><a class="action" href="index.html#contacto">Consultar por email <span aria-hidden="true">↗</span></a></div>
+    </section>
+  </main>
+  <a class="equipment-puma-helper" href="index.html#contacto" aria-label="Puma: consultar por una máquina"><span>¿Buscamos tu equipo?</span><img src="assets/mascota-animada/puma-caminando.webp" alt="" width="384" height="576"></a>
+  <footer class="footer"><div class="wrap footer-bottom"><a href="index.html#inicio">Puma Hi-Tech</a><span>Maquinaria industrial · More Technology</span><a href="index.html#contacto">Contact us ↑</a></div></footer>
+  <dialog class="equipment-dialog" id="equipment-dialog" aria-labelledby="equipment-dialog-title"><button class="dialog-close" id="equipment-dialog-close" type="button" aria-label="Cerrar ficha">×</button><div id="equipment-detail"></div></dialog>
+</body>
+</html>

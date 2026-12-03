@@ -10,17 +10,9 @@ const formatIndex = (index) => String(index + 1).padStart(2, "0");
 
 const topMenu = document.querySelector(".menu-toggle");
 const nav = byId("nav");
-const submenu = byId("nav-families");
-const caret = document.querySelector(".nav-caret");
-
-function setSubmenu(expanded) {
-  submenu.hidden = !expanded;
-  caret.setAttribute("aria-expanded", String(expanded));
-}
 function closeMenu() {
   nav.classList.remove("open");
   topMenu.setAttribute("aria-expanded", "false");
-  setSubmenu(false);
 }
 topMenu.addEventListener("click", () => {
   if (nav.classList.contains("open")) closeMenu();
@@ -29,34 +21,40 @@ topMenu.addEventListener("click", () => {
     topMenu.setAttribute("aria-expanded", "true");
   }
 });
-caret.addEventListener("click", () => setSubmenu(submenu.hidden));
 document.addEventListener("click", (event) => {
   if (!event.target.closest(".top")) closeMenu();
 });
 document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape" && !byId("product-dialog").open) {
-    const returnFocus = submenu.hidden ? topMenu : caret;
-    if (nav.classList.contains("open") || !submenu.hidden) {
-      closeMenu();
-      if (returnFocus.offsetParent) returnFocus.focus();
-      else nav.querySelector("a").focus();
-    }
+  if (event.key === "Escape" && nav.classList.contains("open")) {
+    closeMenu();
+    topMenu.focus();
   }
 });
-submenu.innerHTML = families.map(([key, label]) =>
-  '<a href="#categorias" data-filter="' + key + '">' + toText(label) + '</a>'
-).join("");
 
 const hero = byId("inicio");
 const heroTitle = byId("hero-title");
 const machine = byId("hero-machine");
-const pause = byId("pause");
 const slideSelect = byId("slide-select");
+const mascot = byId("hero-mascot");
+const mascotIdle = "assets/puma-casco.png";
+const mascotWalk = "assets/mascota-animada/puma-caminando.webp";
 let activeSlide = 0;
 let paused = motion.matches;
 let carouselTimer;
+let pumaStepTimer;
+function walkPuma(duration = 2400) {
+  if (motion.matches) return;
+  clearTimeout(pumaStepTimer);
+  hero.dataset.pumaDirection = activeSlide % 2 === 0 ? "left" : "right";
+  hero.classList.add("mascot-walking");
+  mascot.src = mascotWalk;
+  pumaStepTimer = setTimeout(() => {
+    mascot.src = mascotIdle;
+    hero.classList.remove("mascot-walking");
+  }, duration);
+}
 slideSelect.innerHTML = slides.map((slide, index) =>
-  '<button type="button" data-slide="' + index + '" aria-label="' + toText(slide.heading.join(" ")) + '">' + formatIndex(index) + '</button>'
+  '<button type="button" data-slide="' + index + '" aria-label="Mostrar ' + toText(slide.heading.join(" ")) + '" title="' + toText(slide.heading.join(" ")) + '"><span>' + formatIndex(index) + '</span><b>' + toText(slide.heading.join(" ")) + '</b></button>'
 ).join("");
 
 function animateSwap(element) {
@@ -67,28 +65,32 @@ function animateSwap(element) {
 }
 
 function renderSlide(index, animate = true) {
-  activeSlide = index;
-  const slide = slides[index];
+  activeSlide = (index + slides.length) % slides.length;
+  const slide = slides[activeSlide];
   const item = productById.get(slide.product);
   heroTitle.innerHTML = toText(slide.heading[0]) + " <em>" + toText(slide.heading[1]) + "</em>";
   byId("hero-description").textContent = slide.text;
   byId("hero-puma").textContent = slide.puma;
+  byId("station-title").textContent = slide.heading.join(" ").toUpperCase();
   byId("hero-link").dataset.filter = slide.category;
+  byId("hero-link").setAttribute("aria-label", "Ver equipos de " + slide.heading.join(" "));
   machine.src = item.photos[0];
   machine.alt = item.title;
-  slideSelect.querySelectorAll("button").forEach((button, itemIndex) => button.setAttribute("aria-pressed", String(itemIndex === index)));
-  if (animate) [byId("hero-copy"), byId("hero-puma"), machine].forEach(animateSwap);
+  slideSelect.querySelectorAll("button").forEach((button, itemIndex) => button.setAttribute("aria-pressed", String(itemIndex === activeSlide)));
+  byId("showroom-counter").textContent = formatIndex(activeSlide) + " / " + formatIndex(slides.length - 1);
+  if (animate) {
+    [byId("hero-copy"), byId("hero-puma"), machine].forEach(animateSwap);
+    walkPuma();
+  }
 }
 
 function scheduleCarousel() {
   clearInterval(carouselTimer);
-  pause.textContent = paused ? "▶" : "Ⅱ";
-  pause.setAttribute("aria-label", paused ? "Reanudar carrusel" : "Pausar carrusel");
   if (!paused && !document.hidden) {
     carouselTimer = setInterval(() => {
       if (hero.matches(":hover") || hero.contains(document.activeElement) || byId("product-dialog").open) return;
       renderSlide((activeSlide + 1) % slides.length);
-    }, 7200);
+    }, 9000);
   }
 }
 slideSelect.addEventListener("click", (event) => {
@@ -98,11 +100,23 @@ slideSelect.addEventListener("click", (event) => {
     scheduleCarousel();
   }
 });
-pause.addEventListener("click", () => { paused = !paused; scheduleCarousel(); });
-motion.addEventListener("change", () => { paused = motion.matches; scheduleCarousel(); });
+byId("slide-prev").addEventListener("click", () => { renderSlide(activeSlide - 1); scheduleCarousel(); });
+byId("slide-next").addEventListener("click", () => { renderSlide(activeSlide + 1); scheduleCarousel(); });
+motion.addEventListener("change", () => {
+  paused = motion.matches;
+  if (motion.matches) {
+    clearTimeout(pumaStepTimer);
+    mascot.src = mascotIdle;
+    hero.classList.remove("mascot-walking");
+  }
+  scheduleCarousel();
+});
 document.addEventListener("visibilitychange", scheduleCarousel);
 renderSlide(0, false);
 scheduleCarousel();
+
+// El Puma inicia el recorrido mientras la estación de fábrica entra en escena.
+walkPuma(2500);
 
 const filters = byId("filters");
 const productGrid = byId("product-grid");
@@ -160,6 +174,23 @@ document.addEventListener("click", (event) => {
 });
 renderCatalog();
 
+const homeHighlights = [
+  [recommended[0], "CORTE LÁSER", "corte"],
+  [recommended[1], "PLEGADO CNC", "plegado"],
+  [recommended[3], "SOLDADURA", "soldadura"]
+];
+byId("home-highlights").innerHTML = homeHighlights.map(([id, label, category], index) => {
+  const item = productById.get(id);
+  return '<a class="highlight-card" href="equipamientos.html?categoria=' + category + '" target="_blank" rel="noopener">' +
+    '<span class="highlight-index">0' + (index + 1) + '</span>' +
+    (item.photos[0] ? '<img src="' + toText(item.photos[0]) + '" alt="" loading="lazy" width="620" height="360">' : '') +
+    '<div><p>' + label + '</p><h3>' + toText(item.title) + '</h3><span>Ver línea <b aria-hidden="true">↗</b></span></div></a>';
+}).join("");
+byId("home-highlights").addEventListener("click", (event) => {
+  const button = event.target.closest("[data-product]");
+  if (button) openProduct(productById.get(button.dataset.product), button);
+});
+
 byId("process-grid").innerHTML = processes.map(([title, text, category, id, index]) => 
   '<a class="process-card" data-filter="' + category + '" href="#categorias" style="--photo:url(\'' +
   productById.get(id).photos[index] + '\')"><div><h3>' + toText(title) + '</h3><p>' + toText(text) + '</p></div></a>'
@@ -173,6 +204,10 @@ for (const [key, title] of families) {
   group.label = title;
   allProducts.filter((item) => item.category === key).forEach((item) => group.append(new Option(item.title, item.id)));
   inquiryProduct.append(group);
+}
+const requestedEquipment = new URLSearchParams(location.search).get("equipo");
+if (requestedEquipment && Array.from(inquiryProduct.options).some((option) => option.value === requestedEquipment)) {
+  inquiryProduct.value = requestedEquipment;
 }
 
 const detail = byId("detail");
